@@ -1,0 +1,18 @@
+scheme: fine
+features:
+  age:    {quantiles: 8}
+  sex:    {categorical: true}
+  race:   {categorical: true}
+  pir:    {quantiles: 8}
+  height: {quantiles: 8}
+  weight: {quantiles: 8}
+  bmi:    {quantiles: 8}
+  waist:  {quantiles: 8}
+  sbp:    {quantiles: 8}
+  dbp:    {quantiles: 8}
+  tchol:  {quantiles: 8}
+  hdl:    {quantiles: 8}
+  trig:   {quantiles: 8}
+  hba1c:  {quantiles: 8, force_edges: [6.5]}
+  fpg:    {quantiles: 8, force_edges: [126]}
+  diq010: {categorical: true}

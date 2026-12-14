@@ -1,0 +1,3 @@
+[submodule "composition-for-pufferfish"]
+	path = composition-for-pufferfish
+	url = git@github.com:cmla-psu/composition-for-pufferfish.git
