@@ -85,8 +85,7 @@ The smoothing choice matters only for small b. For b of 9 or more, the curve cha
 
 ## Repository layout
 
-- `twin/`, `configs/` and `tests/` contain the pipeline described above.
+- `twin/` and `configs/` contain the pipeline described above.
 - `data/` holds the downloaded and processed data. Git ignores this folder.
 - `results/` holds the outputs of the pipeline.
 - `composition-for-pufferfish/` is a git submodule with the paper's own code. The pipeline does not use it.
-- `bak/` archives earlier exploration that is no longer maintained. It contains the original proposal (`plan.txt`), the plan derived from it (`PLAN.md`), the a(b) curve computed directly from the survey rows, the smoothing and minimum-cell-size variants, and their code and tests.
